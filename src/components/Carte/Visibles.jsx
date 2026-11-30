@@ -74,7 +74,6 @@ function Visibles({ stationnements, quartierActif }) {
     indexDebut + resultatsParPage
   );
 
-
   return (
     <section className="visibles">
       <label className="recherche-places" htmlFor="recherche-places">
