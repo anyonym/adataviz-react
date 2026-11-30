@@ -26,4 +26,4 @@ Par rapport à la version adataviz sans framework :
 - Plus d'affichage des coordonnées GPS brutes
 - Plus d'adresse géographique retournée
 - Plus de fiche détaillée en cliquant sur une fiche dans l'écran de résultats
-- un lien cliquable directement sur la fiche dans l'écran de résultats pour ouvrir la localisation dans OpenStreetMap
+- Lien cliquable directement sur la fiche dans l'écran de résultats pour ouvrir la localisation dans OpenStreetMap
