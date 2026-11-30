@@ -1,5 +1,5 @@
 import { useState } from "react";
-import Carte from "./Carte.jsx";
+import ListeStationnements from "../ListeStationnements.jsx";
 
 // Uniformise le texte pour faciliter les comparaisons.
 function normaliserTexte(texte) {
@@ -97,11 +97,7 @@ function Visibles({ stationnements, quartierActif }) {
         <p>Aucun stationnement ne correspond à votre recherche.</p>
       ) : (
         <>
-          <div className="liste-stationnements">
-            {stationnementsPage.map((stationnements) => (
-              <Carte key={stationnements.id} stationnement={stationnements}></Carte>
-            ))}
-          </div>
+          <ListeStationnements stationnementsPage={stationnementsPage}></ListeStationnements>
 
           {nombrePages > 1 && (
             <div className="pagination">
