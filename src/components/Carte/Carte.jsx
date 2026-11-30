@@ -1,24 +1,22 @@
-import { useState } from 'react';
-import './Carte.css'
+import Minicarte from "../Minicarte.jsx";
 
-function Carte({ commune, id, quartier, nombrePlaces, lon, lat }) {
-    const [ouvert, setOuvert] = useState(false);
-    return (
-        <article className='carte'>
-            <h3>{commune}</h3>
-            <ul>
-                <li>{id}</li>
-                <li>{quartier}</li>
-                <li>{nombrePlaces} places</li>
-            </ul>
-            <button type="button" onClick={() => {setOuvert(!ouvert)}}>
-            {ouvert ? "Masquer les coordonnées" : "Coordonnées GPS"}
-            </button>
-            <ul>    
-                {ouvert && <li>lon : {lon}</li>}
-                {ouvert && <li>lat : {lat}</li>}
-            </ul>
-        </article>
+function Carte({ stationnement }) {
+    return (        
+    <article
+        className="carte-stationnement"
+        >
+        <h2>{stationnement.commune}</h2>
+
+        <p>Quartier : {stationnement.quartier}</p>
+
+        <p>
+            Places disponibles : {stationnement.nombrePlaces}
+        </p>
+
+        <Minicarte
+            coordonnees={stationnement.geoPoint2d}
+        />
+    </article>
     )
 }
 
