@@ -1,6 +1,6 @@
 import Minicarte from "../Minicarte.jsx";
 
-function Carte({ stationnement }) {
+function Carte({ stationnement, setStationnementSelectionne }) {
     return (        
     <article
         className="carte-stationnement"
@@ -16,6 +16,13 @@ function Carte({ stationnement }) {
         <Minicarte
             coordonnees={stationnement.geoPoint2d}
         />
+        <button 
+            onClick={() => {
+                console.log("event");                        
+            setStationnementSelectionne(stationnement)
+            }}>
+                +
+        </button>
     </article>
     )
 }

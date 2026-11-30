@@ -1,8 +1,8 @@
 # README : Adataviz-React
 
-Adataviz-React est une application web qui récupère un jeu de données réel depuis une API publique et l'affiche sous forme de cartes.
-Les données exploitées sont les zones de stationnement dédiées aux motos et 2 roues motorisés, situées dans l'hypercentre de Nantes.
-Des filtres sont applicables par quartiers, et une recherche est possible avec pour critère le nombre de place.
+Adataviz-React est une application web qui récupère un jeu de données réel depuis une API publique et l'affiche sous forme de cartes. 
+Les données exploitées sont les zones de stationnement dédiées aux motos et 2 roues motorisés, situées dans l'hypercentre de Nantes. 
+Des filtres sont applicables par quartiers, et une recherche est possible avec pour critère le nombre de place. 
 Une mini carte permet de localiser visuellement la zone.
 
 ## Utilisation 
@@ -25,5 +25,4 @@ Les coordonnées GPS ont été croisées avec OpenStreetMap afin d'intégrer les
 Par rapport à la version adataviz sans framework :
 - Plus d'affichage des coordonnées GPS brutes
 - Plus d'adresse géographique retournée
-- Plus de fiche détaillée en cliquant sur une fiche dans l'écran de résultats
-- Lien cliquable directement sur la fiche dans l'écran de résultats pour ouvrir la localisation dans OpenStreetMap
+- Lien cliquable sur chaque fiche de résultat pour ouvrir la localisation directement dans OpenStreetMap
