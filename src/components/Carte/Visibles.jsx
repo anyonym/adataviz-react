@@ -1,5 +1,5 @@
-import { useEffect, useState } from "react";
-import Minicarte from "../Minicarte.jsx";
+import { useState } from "react";
+import Carte from "./Carte.jsx";
 
 // Uniformise le texte pour faciliter les comparaisons.
 function normaliserTexte(texte) {
@@ -74,17 +74,6 @@ function Visibles({ stationnements, quartierActif }) {
     indexDebut + resultatsParPage
   );
 
-  // Repart à la première page dès qu'un filtre ou la recherche change.
-  useEffect(() => {
-    setPageActuelle(1);
-  }, [recherche, quartierActif]);
-
-  // Évite de rester sur une page qui n'existe plus après un filtrage.
-  useEffect(() => {
-    if (nombrePages > 0 && pageActuelle > nombrePages) {
-      setPageActuelle(nombrePages);
-    }
-  }, [nombrePages, pageActuelle]);
 
   return (
     <section className="visibles">
@@ -109,23 +98,8 @@ function Visibles({ stationnements, quartierActif }) {
       ) : (
         <>
           <div className="liste-stationnements">
-            {stationnementsPage.map((stationnement) => (
-              <article
-                className="carte-stationnement"
-                key={stationnement.id}
-              >
-                <h2>{stationnement.commune}</h2>
-
-                <p>Quartier : {stationnement.quartier}</p>
-
-                <p>
-                  Places disponibles : {stationnement.nombrePlaces}
-                </p>
-
-                <Minicarte
-                  coordonnees={stationnement.geoPoint2d}
-                />
-              </article>
+            {stationnementsPage.map((stationnements) => (
+              <Carte key={stationnements.id} stationnement={stationnements}></Carte>
             ))}
           </div>
 
