@@ -7,9 +7,9 @@ Une mini carte permet de localiser visuellement la zone.
 
 ## Utilisation 
 
-Ouvrir le dossier adataviz-react dans le terminal puis : 
-`npm install` 
-`npm run dev` 
+Ouvrir le dossier **adataviz-react** dans le terminal puis :
+`npm install`
+`npm run dev`
 
 1. Les filtres par quartier de Nantes s'appliquent avec les 3 boutons de navigation situés en haut de page
 2. Une barre de recherche par nombre de places est disponible juste dessous
