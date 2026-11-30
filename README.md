@@ -7,6 +7,10 @@ Une mini carte permet de localiser visuellement la zone.
 
 ## Utilisation 
 
+Ouvrir le dossier **adataviz-react** dans le terminal puis :
+`npm install`
+`npm run dev`
+
 1. Les filtres par quartier de Nantes s'appliquent avec les 3 boutons de navigation situés en haut de page
 2. Une barre de recherche par nombre de places est disponible juste dessous
 3. Des boutons de pagination apparaissent en bas d'écran selon le nombre de résultats affichés (12 maximum par page)
@@ -15,3 +19,11 @@ Une mini carte permet de localiser visuellement la zone.
 ## Cartographie et données géographiques
 
 Les coordonnées GPS ont été croisées avec OpenStreetMap afin d'intégrer les mini-cartes avec une localisation exacte, un lien permet d'ouvrir la carte OpenStreetMap dans un nouvel onglet.
+
+## Changements notables
+
+Par rapport à la version adataviz sans framework :
+- Plus d'affichage des coordonnées GPS brutes
+- Plus d'adresse géographique retournée
+- Plus de fiche détaillée en cliquant sur une fiche dans l'écran de résultats
+- un lien cliquable directement sur la fiche dans l'écran de résultats pour ouvrir la localisation dans OpenStreetMap
